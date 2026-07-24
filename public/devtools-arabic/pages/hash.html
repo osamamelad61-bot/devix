@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hash Generator — MD5 وSHA-256 | DevTools Arabic</title>
+  <meta name="description" content="توليد بصمات MD5 وSHA-1 وSHA-256 وSHA-512 لأي نص، داخل المتصفح." />
+  <meta property="og:title" content="Hash Generator | DevTools Arabic" />
+  <meta property="og:description" content="بصمات تشفيرية سريعة داخل المتصفح." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script src="../assets/js/theme.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-logo">⚙</span>
+        <span>DevTools <span style="color:var(--primary)">Arabic</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="../index.html" data-i18n="nav.back">← كل الأدوات</a>
+        <div class="nav-actions">
+          <button id="langToggle" class="icon-btn" aria-label="Language">EN</button>
+          <button id="themeToggle" class="icon-btn" aria-label="Theme">🌙</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="tool-page">
+    <div class="tool-header">
+      <div class="badge"># بصمات تشفيرية</div>
+      <h1>Hash Generator</h1>
+      <p>احسب البصمة التشفيرية لأي نص فورًا.</p>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title">النص المدخل</div>
+      <textarea id="hashInput" placeholder="اكتب نصًا لحساب بصمته..."></textarea>
+      <div class="toolbar" style="margin-top: 12px;">
+        <button id="computeBtn" class="btn btn-primary">✨ احسب البصمات</button>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title">MD5 <button class="btn" data-copy="md5Out">📋 نسخ</button></div>
+      <div id="md5Out" class="output-box"></div>
+    </div>
+    <div class="panel">
+      <div class="panel-title">SHA-1 <button class="btn" data-copy="sha1Out">📋 نسخ</button></div>
+      <div id="sha1Out" class="output-box"></div>
+    </div>
+    <div class="panel">
+      <div class="panel-title">SHA-256 <button class="btn" data-copy="sha256Out">📋 نسخ</button></div>
+      <div id="sha256Out" class="output-box"></div>
+    </div>
+    <div class="panel">
+      <div class="panel-title">SHA-512 <button class="btn" data-copy="sha512Out">📋 نسخ</button></div>
+      <div id="sha512Out" class="output-box"></div>
+    </div>
+
+    <div id="status" class="status"></div>
+      <section id="toolGuide" data-tool="hash"></section>
+  </main>
+
+  <script src="../assets/js/i18n.js"></script>
+  <script src="../assets/js/shortcuts.js"></script>
+  <script src="../assets/js/toast.js"></script>
+  <script src="../assets/js/ui.js"></script>
+  <script src="../assets/js/guides.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script>initHash();</script>
+</body>
+</html>

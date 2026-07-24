@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevTools Arabic — أفضل أدوات المطور العربي</title>
+  <meta name="description" content="مجموعة أدوات مطوّرين مجانية باللغة العربية: تنسيق JSON، توليد UUID، توليد كلمات مرور، تشفير Base64، وأكثر. تعمل بالكامل داخل المتصفح دون رفع بياناتك." />
+  <meta name="keywords" content="أدوات مطور, JSON, Base64, UUID, Regex, MD5, SHA-256, كلمة مرور, عربي" />
+  <meta name="author" content="DevTools Arabic" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="DevTools Arabic — أفضل أدوات المطور العربي" />
+  <meta property="og:description" content="أدوات مطوّرين احترافية عربية تعمل داخل متصفحك دون خادم." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="DevTools Arabic" />
+  <meta name="twitter:description" content="أدوات مطوّرين عربية سريعة وآمنة." />
+  <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css" />
+  <script src="./assets/js/theme.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="./index.html" class="brand">
+        <span class="brand-logo">⚙</span>
+        <span>DevTools <span style="color:var(--primary)">Arabic</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="#tools" data-i18n="nav.tools">الأدوات</a>
+        <a href="#features" data-i18n="nav.features">المميزات</a>
+        <a href="#footer" data-i18n="nav.contact">تواصل</a>
+        <div class="nav-actions">
+          <button id="langToggle" class="icon-btn" aria-label="Language">EN</button>
+          <button id="themeToggle" class="icon-btn" aria-label="Theme">🌙</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-badge animate animate-1" data-i18n="hero.badge">✨ أدوات مطوّرين احترافية — 100% مجانية</div>
+    <h1 class="animate animate-2" data-i18n="hero.title">أفضل أدوات المطور العربي</h1>
+    <p class="animate animate-3" data-i18n="hero.desc">
+      مجموعة أدوات سريعة وآمنة تعمل بالكامل داخل متصفحك — بدون خادم، بدون رفع بيانات، وبدون تسجيل. صُممت خصيصًا للمطورين العرب.
+    </p>
+    <div class="search-wrap animate animate-3">
+      <input type="text" id="toolSearch" class="search-input" data-i18n-ph="hero.search" placeholder="🔍 ابحث عن أداة..." />
+    </div>
+    <div class="visits-pill">
+      <span class="dot"></span>
+      <span data-visits>…</span>
+      <span data-i18n="visits.badge">زيارة</span>
+    </div>
+  </header>
+
+  <section id="tools" class="section">
+    <h2 class="section-title" data-i18n="tools.title">الأدوات المتاحة</h2>
+    <p class="section-sub" data-i18n="tools.sub">اختر الأداة التي تحتاجها للبدء فورًا</p>
+    <div class="cards-grid">
+      <a href="./pages/json-formatter.html" class="tool-card">
+        <div class="tool-icon">{ }</div>
+        <h3 data-i18n="card.json_fmt">JSON Formatter</h3>
+        <p data-i18n="card.json_fmt_d">تنسيق وتجميل ملفات JSON مع دعم النسخ والتنزيل.</p>
+      </a>
+      <a href="./pages/json-validator.html" class="tool-card">
+        <div class="tool-icon">✓</div>
+        <h3 data-i18n="card.json_val">JSON Validator</h3>
+        <p data-i18n="card.json_val_d">التحقق من صحة JSON وعرض الأخطاء بدقة السطر والعمود.</p>
+      </a>
+      <a href="./pages/base64.html" class="tool-card">
+        <div class="tool-icon">🔐</div>
+        <h3 data-i18n="card.base64">Base64 Encoder/Decoder</h3>
+        <p data-i18n="card.base64_d">تشفير وفك تشفير النصوص بصيغة Base64 مع دعم UTF-8.</p>
+      </a>
+      <a href="./pages/uuid.html" class="tool-card">
+        <div class="tool-icon">🆔</div>
+        <h3 data-i18n="card.uuid">UUID Generator</h3>
+        <p data-i18n="card.uuid_d">توليد معرّفات UUID v4 عشوائية بسرعة عالية.</p>
+      </a>
+      <a href="./pages/password.html" class="tool-card">
+        <div class="tool-icon">🔑</div>
+        <h3 data-i18n="card.pass">Password Generator</h3>
+        <p data-i18n="card.pass_d">توليد كلمات مرور قوية مع مؤشر قوة تفاعلي.</p>
+      </a>
+      <a href="./pages/hash.html" class="tool-card">
+        <div class="tool-icon">#</div>
+        <h3 data-i18n="card.hash">Hash Generator</h3>
+        <p data-i18n="card.hash_d">توليد بصمات MD5 وSHA-1 وSHA-256 وSHA-512.</p>
+      </a>
+      <a href="./pages/timestamp.html" class="tool-card">
+        <div class="tool-icon">⏱</div>
+        <h3 data-i18n="card.ts">Timestamp Converter</h3>
+        <p data-i18n="card.ts_d">تحويل بين Unix Timestamp والتاريخ في كل الاتجاهات.</p>
+      </a>
+      <a href="./pages/regex.html" class="tool-card">
+        <div class="tool-icon">.*</div>
+        <h3 data-i18n="card.regex">Regex Tester</h3>
+        <p data-i18n="card.regex_d">اختبار التعبيرات النمطية مع تظليل مباشر للنتائج.</p>
+      </a>
+      <a href="./pages/color-converter.html" class="tool-card">
+        <div class="tool-icon">🎨</div>
+        <h3 data-i18n="card.color">Color Converter</h3>
+        <p data-i18n="card.color_d">تحويل بين HEX وRGB وHSL مع معاينة اللون مباشرة.</p>
+      </a>
+    </div>
+  </section>
+
+  <section id="features" class="section">
+    <h2 class="section-title" data-i18n="features.title">لماذا DevTools Arabic؟</h2>
+    <p class="section-sub" data-i18n="features.sub">لأننا نهتم بخصوصيتك وسرعة عملك</p>
+    <div class="features-grid">
+      <div class="feature">
+        <div class="feature-icon">⚡</div>
+        <h4 data-i18n="features.fast">سريع للغاية</h4>
+        <p data-i18n="features.fast_d">كل الأدوات تعمل داخل متصفحك بدون أي انتظار.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🔒</div>
+        <h4 data-i18n="features.priv">خصوصية كاملة</h4>
+        <p data-i18n="features.priv_d">بياناتك لا تغادر جهازك أبدًا — لا خادم ولا تخزين.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🌙</div>
+        <h4 data-i18n="features.dark">وضع داكن أنيق</h4>
+        <p data-i18n="features.dark_d">واجهة مريحة للعين تدعم الاستخدام لفترات طويلة.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">📱</div>
+        <h4 data-i18n="features.resp">متجاوب</h4>
+        <p data-i18n="features.resp_d">يعمل بشكل مثالي على الهاتف واللوحي والحاسوب.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🆓</div>
+        <h4 data-i18n="features.free">مجاني بالكامل</h4>
+        <p data-i18n="features.free_d">بدون تسجيل، بدون إعلانات، بدون قيود.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🌐</div>
+        <h4 data-i18n="features.ar">عربي بالكامل</h4>
+        <p data-i18n="features.ar_d">واجهة عربية أصيلة مع دعم كامل لاتجاه RTL.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer" class="footer">
+    <div class="brand">
+      <span class="brand-logo">⚙</span>
+      <span>DevTools <span style="color:var(--primary)">Arabic</span></span>
+    </div>
+    <p data-i18n="footer.desc">مجموعة أدوات مطوّرين مجانية باللغة العربية.</p>
+    <div class="footer-links">
+      <a href="./index.html" data-i18n="footer.home">الرئيسية</a>
+      <a href="#tools" data-i18n="nav.tools">الأدوات</a>
+      <a href="#features" data-i18n="nav.features">المميزات</a>
+    </div>
+    <p class="visits-footer">
+      <span data-i18n="footer.visits">عدد زيارات الموقع:</span>
+      <span data-visits>…</span>
+    </p>
+    <p style="margin-top: 20px; font-size: .875rem;" data-i18n="footer.rights">© 2026 DevTools Arabic — جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <script src="./assets/js/i18n.js"></script>
+  <script src="assets/js/shortcuts.js"></script>
+  <script src="./assets/js/toast.js"></script>
+  <script src="./assets/js/visitor.js"></script>
+  <script src="./assets/js/ui.js"></script>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>

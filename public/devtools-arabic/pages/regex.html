@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Regex Tester — اختبار التعابير النمطية | DevTools Arabic</title>
+  <meta name="description" content="اختبر التعابير النمطية Regex مع تظليل مباشر للنتائج داخل النص." />
+  <meta property="og:title" content="Regex Tester | DevTools Arabic" />
+  <meta property="og:description" content="اختبار Regex مع تظليل مباشر." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script src="../assets/js/theme.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-logo">⚙</span>
+        <span>DevTools <span style="color:var(--primary)">Arabic</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="../index.html" data-i18n="nav.back">← كل الأدوات</a>
+        <div class="nav-actions">
+          <button id="langToggle" class="icon-btn" aria-label="Language">EN</button>
+          <button id="themeToggle" class="icon-btn" aria-label="Theme">🌙</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="tool-page">
+    <div class="tool-header">
+      <div class="badge">.* Regex</div>
+      <h1>Regex Tester</h1>
+      <p>اكتب تعبيرك النمطي والنص واحصل على التطابقات فورًا.</p>
+    </div>
+
+    <div class="panel">
+      <div class="field">
+        <label>التعبير النمطي</label>
+        <input id="regexInput" class="input" placeholder="\\d+" />
+      </div>
+      <div class="field">
+        <label>Flags</label>
+        <input id="flagsInput" class="input" placeholder="gi" value="gi" />
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title">النص</div>
+      <textarea id="textInput" placeholder="ألصق النص للبحث فيه..."></textarea>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title">النتيجة <span id="matchInfo" style="color:var(--accent); font-weight:600;"></span></div>
+      <div id="regexOutput" class="output-box regex-output"></div>
+    </div>
+
+    <div id="status" class="status"></div>
+      <section id="toolGuide" data-tool="regex"></section>
+  </main>
+
+  <script src="../assets/js/i18n.js"></script>
+  <script src="../assets/js/shortcuts.js"></script>
+  <script src="../assets/js/toast.js"></script>
+  <script src="../assets/js/ui.js"></script>
+  <script src="../assets/js/guides.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script>initRegex();</script>
+</body>
+</html>

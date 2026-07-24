@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UUID Generator — توليد UUID | DevTools Arabic</title>
+  <meta name="description" content="توليد معرّفات UUID v4 عشوائية بسرعة عالية مع إمكانية النسخ والتنزيل." />
+  <meta property="og:title" content="UUID Generator | DevTools Arabic" />
+  <meta property="og:description" content="أنشئ UUIDs جاهزة للاستخدام فورًا." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script src="../assets/js/theme.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-logo">⚙</span>
+        <span>DevTools <span style="color:var(--primary)">Arabic</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="../index.html" data-i18n="nav.back">← كل الأدوات</a>
+        <div class="nav-actions">
+          <button id="langToggle" class="icon-btn" aria-label="Language">EN</button>
+          <button id="themeToggle" class="icon-btn" aria-label="Theme">🌙</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="tool-page">
+    <div class="tool-header">
+      <div class="badge">🆔 معرّفات فريدة</div>
+      <h1>UUID Generator</h1>
+      <p>توليد معرّفات UUID v4 قوية عشوائيًا.</p>
+    </div>
+
+    <div class="panel">
+      <div class="field">
+        <label for="uuidCount">عدد المعرّفات (1 - 100)</label>
+        <input type="number" id="uuidCount" class="input" min="1" max="100" value="1" />
+      </div>
+      <div class="toolbar">
+        <button id="genBtn" class="btn btn-primary">✨ توليد</button>
+        <button id="copyBtn" class="btn">📋 نسخ الكل</button>
+        <button id="downloadBtn" class="btn btn-success">⬇ تنزيل</button>
+      </div>
+      <textarea id="uuidOutput" readonly style="min-height: 200px;"></textarea>
+    </div>
+    <div id="status" class="status"></div>
+      <section id="toolGuide" data-tool="uuid"></section>
+  </main>
+
+  <script src="../assets/js/i18n.js"></script>
+  <script src="../assets/js/shortcuts.js"></script>
+  <script src="../assets/js/toast.js"></script>
+  <script src="../assets/js/ui.js"></script>
+  <script src="../assets/js/guides.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script>initUuid();</script>
+</body>
+</html>

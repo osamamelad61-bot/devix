@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Timestamp Converter — تحويل الطوابع الزمنية | DevTools Arabic</title>
+  <meta name="description" content="تحويل بين Unix Timestamp والتاريخ في كلا الاتجاهين مع عرض الوقت الحالي." />
+  <meta property="og:title" content="Timestamp Converter | DevTools Arabic" />
+  <meta property="og:description" content="حوّل بين الطوابع الزمنية والتاريخ بسهولة." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script src="../assets/js/theme.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-logo">⚙</span>
+        <span>DevTools <span style="color:var(--primary)">Arabic</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="../index.html" data-i18n="nav.back">← كل الأدوات</a>
+        <div class="nav-actions">
+          <button id="langToggle" class="icon-btn" aria-label="Language">EN</button>
+          <button id="themeToggle" class="icon-btn" aria-label="Theme">🌙</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="tool-page">
+    <div class="tool-header">
+      <div class="badge">⏱ وقت</div>
+      <h1>Timestamp Converter</h1>
+      <p>تحويل بين Unix Timestamp والتاريخ.</p>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title">الوقت الحالي
+        <button id="copyNow" class="btn">📋 نسخ</button>
+      </div>
+      <div id="nowOut" class="output-box"></div>
+    </div>
+
+    <div class="grid-2">
+      <div class="panel">
+        <div class="panel-title">Timestamp → تاريخ</div>
+        <input id="tsInput" class="input" placeholder="مثال: 1700000000 أو 1700000000000" />
+        <div class="toolbar" style="margin-top:12px;">
+          <button id="tsToDate" class="btn btn-primary">تحويل</button>
+        </div>
+        <pre id="dateOut" class="output-box" style="margin-top:12px;"></pre>
+      </div>
+      <div class="panel">
+        <div class="panel-title">تاريخ → Timestamp</div>
+        <input id="dateInput" type="datetime-local" class="input" />
+        <div class="toolbar" style="margin-top:12px;">
+          <button id="dateToTs" class="btn btn-primary">تحويل</button>
+        </div>
+        <pre id="tsOut" class="output-box" style="margin-top:12px;"></pre>
+      </div>
+    </div>
+    <div id="status" class="status"></div>
+      <section id="toolGuide" data-tool="timestamp"></section>
+  </main>
+
+  <script src="../assets/js/i18n.js"></script>
+  <script src="../assets/js/shortcuts.js"></script>
+  <script src="../assets/js/toast.js"></script>
+  <script src="../assets/js/ui.js"></script>
+  <script src="../assets/js/guides.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script>initTimestamp();</script>
+</body>
+</html>
